@@ -1,0 +1,7 @@
+requests
+openai
+bandit
+ruff
+radon
+PyYAML
+python-dotenv

@@ -1,0 +1,8 @@
+llm_enabled: true
+model: gpt-5
+extra_context_files: 8
+context_lines_per_file: 200
+system_prompt: |
+  You are a senior software engineer performing a code review.
+  Focus on architecture, performance, and security risks.
+  Avoid nitpicks unless they hide deeper issues.
